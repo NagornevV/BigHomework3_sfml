@@ -1,0 +1,11 @@
+#pragma once
+
+enum GameState {
+    MAIN_MENU,
+    EXPEDITION_SELECTION,
+    MARKETPLACE,
+    MUSEUM,
+    EXCAVATION_SITE,
+    SAVE_LOAD_MENU,
+    GAME_END
+};
